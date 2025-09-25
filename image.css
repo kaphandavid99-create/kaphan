@@ -1,0 +1,44 @@
+body {
+    background-color: black;
+    color: white;
+}
+img {
+    border: 2px solid white;
+    border-radius: 10px;
+    width: 10%;
+    object-fit: cover;
+    filter: saturate(0);
+    height: 210px;
+    transition: all 0.5s ease-in-out;
+    margin: 10px;
+}
+
+img:hover {
+    filter: saturate(100%);
+    width: 50%;
+}
+h1:hover {
+    color: red;
+    transition: all 0.6s ease-in-out;
+}
+
+h1 {
+    text-align: center;
+    text-decoration: underline;
+    background-color: gold;
+    padding: 20px;
+    border-radius: 10px;
+    
+}
+h2 {
+    text-align: center ;
+    text-decoration: underline;
+    background-color: blue;
+    padding: 20px;
+    border-radius: 10px;
+
+}
+h2:hover {
+    color: red;
+transition: all 0.5s ease-in-out;
+}

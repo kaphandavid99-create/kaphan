@@ -1,0 +1,109 @@
+header h1 {
+    color: rgb(2, 41, 32);
+    text-align: center;
+    margin-bottom: 50px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+section {
+    display: flex;
+    gap: 40px;
+    justify-content: center;
+    
+}
+
+div {
+    border: 0px solid white;
+    border-radius: 10px;
+    box-shadow: 0px 0px 6px;
+    padding: 40px;
+
+}
+div ul{
+    list-style: none;
+
+}
+ .d2 {
+    border-top: 8px solid rgb(98, 186, 221);
+    height: 300px;
+    width: 250px;
+
+}
+.d1 {
+    border-top:8px solid rgb(199, 66, 199) ;
+    height: 300px;
+    width: 250px;
+
+}
+.d3 {
+    border-top: 8px solid rgb(41, 189, 159);
+    width: 250px;
+    height: 300px;
+}
+.d1 h2 {
+    font-family: Arial, Helvetica, sans-serif;
+    color: rgb(19, 19, 74);
+}
+.d2 h2 {
+    font-family: Arial, Helvetica, sans-serif;
+    color: rgb(22, 22, 63);
+
+}
+.d3 h2 {
+    font-family: Arial, Helvetica, sans-serif;
+    color: rgb(10, 33, 26);
+}
+ .d1 ul li a {
+    margin-top: auto;
+    text-align: center;
+}
+.d1 p {
+    font-family: Arial, Helvetica, sans-serif;
+}
+.d2 p {
+    font-family: Arial, Helvetica, sans-serif;
+}
+.d3 p {
+    font-family: Arial, Helvetica, sans-serif;
+}
+section a {
+    color: rgb(1, 59, 55);
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: 600;
+}
+.d1 a:hover{
+    color: purple;
+}
+.d2 a:hover{
+    color: skyblue;
+}
+.d3 a:hover{
+    color: rgb(55, 193, 149);
+}
+section li {
+    margin-top: 70px;
+    margin-right: 100px;
+    position: relative;
+    right: 40px;
+}
+.d2 a {
+    white-space: nowrap;
+}
+.d3 a {
+    white-space: nowrap;
+}
+section {
+    padding: 40px;
+}
+.d2 li {
+    position: relative;
+    top: 115px;
+}
+
+.d3 li {
+    position: relative;
+    top: 100px;
+}
+.d1 li {
+    position: relative;
+    top: 100px;
+}
